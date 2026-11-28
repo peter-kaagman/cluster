@@ -6,6 +6,7 @@ authentik:
     secretName: authentik-config
 
 server:
+  replicas: 0
   ingress:
     enabled: true
 
@@ -21,3 +22,6 @@ server:
       - secretName: portal-prjv-tls
         hosts:
           - portal.prjv.nl
+
+worker:
+  replicas: 0
