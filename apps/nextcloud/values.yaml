@@ -1,6 +1,8 @@
 nextcloud:
   host: nc.prjv.nl
 
+  replicaCount: 0
+
   trustedDomains:
     - nc.prjv.nl
 
