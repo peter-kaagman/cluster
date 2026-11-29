@@ -1,7 +1,6 @@
 nextcloud:
   host: nc.prjv.nl
 
-  replicaCount: 0
 
   trustedDomains:
     - nc.prjv.nl
@@ -66,6 +65,8 @@ nextcloud:
           'jwt_secret' => getenv('ONLYOFFICE_JWT_SECRET') ?: '',
         ),
       );
+
+replicaCount: 0
 
 cronjob:
   enabled: true
